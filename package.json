@@ -1,0 +1,14 @@
+{
+  "name": "agentify-bot",
+  "version": "7.5.0",
+  "description": "Telegram бот для імпорту кандидатів в Teamtailor (Agentify)",
+  "main": "worker.js",
+  "scripts": {
+    "dev": "wrangler dev",
+    "deploy": "wrangler deploy",
+    "tail": "wrangler tail"
+  },
+  "devDependencies": {
+    "wrangler": "^3.0.0"
+  }
+}
